@@ -50,8 +50,8 @@ I am the founder of **Noklity**, an emerging e-commerce and retail tech brand fo
 ---
 
 ### 🤝 Connect with Me
-- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) *(Update this link)*
-- 🌐 **Business Portfolio:** [noklity.com](https://noklity.com)
+- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/ahammodbd) 
+- 🌐 **Business Portfolio:** [[noklity.com](https://noklity.com)](https://www.linkedin.com/in/ahammodbd/)
 - 📧 **Email:** `info@noklity.com` 
 
 <p align="center">
