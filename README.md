@@ -10,7 +10,7 @@ A passionate Computer Science & Engineering student driven by building impactful
 I am the founder of **Noklity**, an emerging e-commerce and retail tech brand focused on delivering streamlined digital commerce solutions. 
 
 * 🌐 **Official Website:** [noklity.com](https://noklity.com)
-* 📱 **Mobile App:** Download our official application on the [Google Play Store](https://play.google.com/store) *(Replace with your actual app link)*
+* 📱 **Mobile App:** Download our official application on the [Google Play Store]([https://play.google.com/store](https://play.google.com/apps/test/com.noklity.financepro/3))
 
 *We leverage a modern stack including React, Node.js, and high-performance cloud databases to provide a fast, secure, and intuitive shopping experience.*
 
@@ -52,7 +52,7 @@ I am the founder of **Noklity**, an emerging e-commerce and retail tech brand fo
 ### 🤝 Connect with Me
 - 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) *(Update this link)*
 - 🌐 **Business Portfolio:** [noklity.com](https://noklity.com)
-- 📧 **Email:** `your.email@example.com` *(Update this link)*
+- 📧 **Email:** `info@noklity.com` 
 
 <p align="center">
   <i>"Building scalability, one line of code at a time."</i> ✨
