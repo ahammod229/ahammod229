@@ -36,18 +36,8 @@ I am the founder of **Noklity**, an emerging e-commerce and retail tech brand fo
 
 ---
 
-### 📊 GitHub Stats & Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME_HERE&show_icons=true&theme=visual&hide_border=true&count_private=true" alt="Ahammod's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME_HERE&layout=compact&theme=visual&hide_border=true" alt="Top Languages" width="48%" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME_HERE&theme=visual&hide_border=true" alt="GitHub Streak" width="98%" />
-</p>
-
----
 
 ### 🤝 Connect with Me
 - 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/ahammodbd) 
