@@ -1,6 +1,6 @@
 <!--
   Ahammod Ali | GitHub Profile
-  Keep this profile focused on real work. Update project status and links as they become public.
+  This page highlights selected work. Private projects are described at a high level only.
 -->
 
 <div align="center">
@@ -19,39 +19,41 @@ I build software products, business systems, and practical engineering projects.
 
 ## About
 
-I'm a software developer and technology entrepreneur interested in turning practical ideas into useful products. My work spans web applications, mobile apps, business software, payment workflows, and electronics engineering.
+I'm a software developer and technology entrepreneur interested in turning practical ideas into useful products. My work spans web applications, Android and Flutter apps, business software, payment workflows, and electronics engineering.
 
 - **Founder:** [NOKLITY](https://noklity.com) — technology and commerce venture
 - **Building:** digital products, internal business tools, and customer-facing applications
 - **Exploring:** software engineering, automation, embedded systems, and PCB design
-- **Approach:** ship useful solutions, document the engineering, and keep improving
+- **Approach:** solve real problems, document the engineering, and keep improving
 
 ## Selected work
 
-A selection of projects across software, business systems, and hardware. Some projects are private; their source code and operational details are intentionally not published.
+A curated selection of projects across software, business systems, mobile apps, and hardware. Private projects are described here for portfolio context; their source code and internal implementation details are not public.
 
-| Project | Area | Overview | Access |
+| Project | Focus | Overview | Visibility |
 |---|---|---|---|
-| [ReuseDo](https://github.com/ahammod229/reusedo) | Community marketplace | Bangladesh-focused platform for giving and exchanging pre-owned items, with web app, API, and admin workflows. | Public repository |
-| [Doctorscare](https://github.com/ahammod229/Doctorscare) | Healthcare software | Full-stack clinic and appointment management concept with patient, doctor, and admin experiences. | Public repository |
-| **NOKLITY Storefront** | E-commerce | Storefront and administration platform for product catalog, commerce operations, and brand configuration. | Private project |
-| **NOKLITY Business OS** | Business software | Inventory, purchasing, sales, finance, invoicing, and production workflows for business operations. | Private project |
-| **BanglaQR Payments** | Payment technology | QR-based payment workflow and checkout integration exploration for Bangladesh. | Private project |
-| **Mini DC UPS & PCB Designs** | Hardware engineering | Custom router/ONU backup power boards, battery management, PCB layouts, and manufacturing files. | Private project |
-| **Sothik Namaz** | Mobile application | Bengali-first Flutter app for prayer learning and Islamic educational content. | Private project |
-| **ONROUN Business OS** | Business software | ERP-style workflows for inventory, purchases, sales, partner funds, and reporting. | Private project |
+| [ReuseDo](https://github.com/ahammod229/reusedo) | Community marketplace | Bangladesh-focused platform for giving and exchanging pre-owned items, with web app, API, and admin workflows. | Public |
+| [Doctorscare](https://github.com/ahammod229/Doctorscare) | Healthcare software | Full-stack clinic and appointment management system concept with patient, doctor, and admin experiences. | Public |
+| **NOKLITY Storefront** | E-commerce | Storefront and administration platform for product catalog, commerce workflows, and brand configuration. | Private |
+| **NOKLITY Business OS** | Business software | Inventory, purchasing, sales, finance, invoicing, and production workflows for business operations. | Private |
+| **Finance Flow & Finance Pro** | Android apps | Personal finance and budgeting applications built with Kotlin and Jetpack Compose. | Private |
+| **Sothik Namaz** | Flutter app | Bengali-first prayer learning and Islamic educational application. | Private |
+| **BanglaQR Payments** | Payment technology | QR-based payment and checkout workflow project for the Bangladesh market. | Private |
+| **Mini DC UPS & PCB Designs** | Hardware engineering | Custom router/ONU backup-power boards, battery systems, PCB layouts, BOMs, and manufacturing files. | Private |
+| **ONROUN Business OS** | Business software | ERP-style workflows for inventory, purchases, sales, partner funds, and reporting. | Private |
+| **M&A Enterprise POS** | Retail software | Offline-first point-of-sale system for a retail business. | Private |
 
 ## Technology
 
-Tools and technologies I work with across projects:
+Technologies used across my projects and experiments:
 
-**Languages:** JavaScript · TypeScript · C++ · Java · Dart
+**Languages:** JavaScript · TypeScript · Kotlin · Dart · Java · C++
 
-**Frontend:** React · Next.js · Vite · HTML · CSS · Tailwind CSS
+**Web:** React · Next.js · Vite · Node.js · Express · Tailwind CSS
 
-**Backend & data:** Node.js · Express · PostgreSQL · Supabase · Firebase
+**Mobile:** Flutter · Android · Jetpack Compose
 
-**Mobile:** Flutter
+**Data & cloud:** PostgreSQL · Supabase · Firebase
 
 **Tools & infrastructure:** Git · GitHub · Linux · Docker
 
