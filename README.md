@@ -11,7 +11,7 @@
 
 I build software products, business systems, and practical engineering projects.
 
-[Website](https://noklity.com) · [GitHub](https://github.com/ahammod229) · [LinkedIn](https://www.linkedin.com/in/ahammodbd/)
+[NOKLITY Business Website](https://noklity.com) · [GitHub](https://github.com/ahammod229) · [LinkedIn](https://www.linkedin.com/in/ahammodbd/)
 
 </div>
 
@@ -51,28 +51,28 @@ A curated selection of projects across software, business systems, mobile apps, 
 
 ## Google Play Apps
 
-A selection of Android apps published under **NOKLITY**. Select an app icon or its Google Play badge to open the official listing and install it.
+**Published by NOKLITY** · Four Android apps available through Google Play.
+
+Tap an app icon or the official Google Play badge to open its store listing.
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.noklity.sothiknamaz">
-        <img src="./assets/apps/sothik-namaz.png" width="92" height="92" alt="Sothik Namaz app icon" />
+        <img src="./assets/apps/sothik-namaz.png" width="112" height="112" alt="Sothik Namaz – Prayer & Adhan app icon" />
       </a>
-      <br />
-      <strong>Sothik Namaz – Prayer &amp; Adhan</strong>
-      <p>Bengali-first prayer learning and Islamic educational app.</p>
+      <h3>Sothik Namaz – Prayer &amp; Adhan</h3>
+      <p>Prayer time, Adhan, and complete prayer learning.</p>
       <a href="https://play.google.com/store/apps/details?id=com.noklity.sothiknamaz">
         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="48" alt="Get it on Google Play" />
       </a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.noklity">
-        <img src="./assets/apps/noklity.png" width="92" height="92" alt="NOKLITY app icon" />
+        <img src="./assets/apps/noklity.png" width="112" height="112" alt="NOKLITY app icon" />
       </a>
-      <br />
-      <strong>NOKLITY</strong>
-      <p>The official NOKLITY shopping app for products and online commerce.</p>
+      <h3>NOKLITY</h3>
+      <p>Official shopping app for the NOKLITY business.</p>
       <a href="https://play.google.com/store/apps/details?id=com.noklity">
         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="48" alt="Get it on Google Play" />
       </a>
@@ -81,22 +81,20 @@ A selection of Android apps published under **NOKLITY**. Select an app icon or i
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.noklity.financeflow">
-        <img src="./assets/apps/finance-flow.png" width="92" height="92" alt="Finance Flow app icon" />
+        <img src="./assets/apps/finance-flow.png" width="112" height="112" alt="Finance Flow app icon" />
       </a>
-      <br />
-      <strong>Finance Flow: Expense Tracker</strong>
-      <p>Expense tracking, budgeting, and AI-powered money insights.</p>
+      <h3>Finance Flow: Expense Tracker</h3>
+      <p>Expense tracking, budgeting, and AI money insights.</p>
       <a href="https://play.google.com/store/apps/details?id=com.noklity.financeflow">
         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="48" alt="Get it on Google Play" />
       </a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.noklity.financepro">
-        <img src="./assets/apps/finance-pro.png" width="92" height="92" alt="Finance Pro app icon" />
+        <img src="./assets/apps/finance-pro.png" width="112" height="112" alt="Finance Pro app icon" />
       </a>
-      <br />
-      <strong>Finance Pro</strong>
-      <p>A personal finance and budget management app to track, plan, and grow.</p>
+      <h3>Finance Pro</h3>
+      <p>Personal finance and budget management.</p>
       <a href="https://play.google.com/store/apps/details?id=com.noklity.financepro">
         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="48" alt="Get it on Google Play" />
       </a>
@@ -105,8 +103,10 @@ A selection of Android apps published under **NOKLITY**. Select an app icon or i
 </table>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/developer?id=NOKLITY"><strong>View all apps by NOKLITY on Google Play →</strong></a>
+  <strong>All apps are published under NOKLITY.</strong><br />
+  <a href="https://play.google.com/store/apps/developer?id=NOKLITY">Explore the NOKLITY Google Play developer page →</a>
 </p>
+
 
 ## Technology
 
@@ -128,7 +128,7 @@ Technologies used across my projects and experiments:
 
 I founded **[NOKLITY](https://noklity.com)** to build a technology-led commerce business. Alongside the storefront, I work on internal software and engineering initiatives that support operations and product development.
 
-Explore the company: **[noklity.com](https://noklity.com)**
+Business website: **[NOKLITY — noklity.com](https://noklity.com)**
 
 ## Current interests
 
@@ -140,7 +140,7 @@ Explore the company: **[noklity.com](https://noklity.com)**
 
 ## Connect
 
-- **Website:** [noklity.com](https://noklity.com)
+- **NOKLITY Business Website:** [noklity.com](https://noklity.com)
 - **GitHub:** [@ahammod229](https://github.com/ahammod229)
 - **LinkedIn:** [ahammodbd](https://www.linkedin.com/in/ahammodbd/)
 - **Business contact:** info@noklity.com
