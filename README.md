@@ -7,9 +7,9 @@
 
 # Ahammod Ali
 
-**Founder · Software Developer · Technology Builder**
+**Entrepreneur · Owner & CEO, NOKLITY · CEO, ONROUN**
 
-I build software products, business systems, and practical engineering projects.
+I build and lead businesses, develop new ventures, and explore technology-driven solutions.
 
 [NOKLITY Business Website](https://noklity.com) · [GitHub](https://github.com/ahammod229) · [LinkedIn](https://www.linkedin.com/in/ahammodbd/)
 
@@ -19,12 +19,13 @@ I build software products, business systems, and practical engineering projects.
 
 ## About
 
-I'm a software developer and technology entrepreneur interested in turning practical ideas into useful products. My work spans web applications, Android and Flutter apps, business software, payment workflows, and electronics engineering.
+I'm an entrepreneur focused on building companies, developing business opportunities, and turning practical ideas into sustainable products and services. I lead two ventures while staying closely involved in product strategy, technology, and execution.
 
-- **Founder:** [NOKLITY](https://noklity.com) — technology and commerce venture
-- **Building:** digital products, internal business tools, and customer-facing applications
-- **Exploring:** software engineering, automation, embedded systems, and PCB design
-- **Approach:** solve real problems, document the engineering, and keep improving
+- **Owner & CEO:** [NOKLITY](https://noklity.com) — my technology and commerce company
+- **CEO:** ONROUN — business and venture operations
+- **Entrepreneurial focus:** company building, business strategy, operations, and product development
+- **Technology interests:** software, mobile applications, automation, electronics, and PCB design
+- **Approach:** identify real problems, build useful solutions, and grow sustainable businesses
 
 ## Education
 
@@ -124,11 +125,21 @@ Technologies used across my projects and experiments:
 
 **Hardware:** PCB design · power electronics · battery systems · microcontrollers
 
-## NOKLITY
+## Companies
 
-I founded **[NOKLITY](https://noklity.com)** to build a technology-led commerce business. Alongside the storefront, I work on internal software and engineering initiatives that support operations and product development.
+### NOKLITY
+
+**Owner & CEO**
+
+I own and lead NOKLITY, a technology and commerce company. My work includes company direction, business operations, product development, and technology-led commerce initiatives.
 
 Business website: **[NOKLITY — noklity.com](https://noklity.com)**
+
+### ONROUN
+
+**CEO**
+
+I also serve as CEO of ONROUN, leading its business direction, operations, and development.
 
 ## Current interests
 
