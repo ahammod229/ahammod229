@@ -26,6 +26,12 @@ I'm a software developer and technology entrepreneur interested in turning pract
 - **Exploring:** software engineering, automation, embedded systems, and PCB design
 - **Approach:** solve real problems, document the engineering, and keep improving
 
+## Education
+
+**Metropolitan University, Sylhet**  
+Computer Science & Engineering (CSE)  
+**Section:** 61 · **Batch:** C
+
 ## Selected work
 
 A curated selection of projects across software, business systems, mobile apps, and hardware. Private projects are described here for portfolio context; their source code and internal implementation details are not public.
@@ -42,6 +48,65 @@ A curated selection of projects across software, business systems, mobile apps, 
 | **Mini DC UPS & PCB Designs** | Hardware engineering | Custom router/ONU backup-power boards, battery systems, PCB layouts, BOMs, and manufacturing files. | Private |
 | **ONROUN Business OS** | Business software | ERP-style workflows for inventory, purchases, sales, partner funds, and reporting. | Private |
 | **M&A Enterprise POS** | Retail software | Offline-first point-of-sale system for a retail business. | Private |
+
+## Google Play Apps
+
+A selection of Android apps published under **NOKLITY**. Select an app icon or its Google Play badge to open the official listing and install it.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.noklity.sothiknamaz">
+        <img src="./assets/apps/sothik-namaz.png" width="92" height="92" alt="Sothik Namaz app icon" />
+      </a>
+      <br />
+      <strong>Sothik Namaz – Prayer &amp; Adhan</strong>
+      <p>Bengali-first prayer learning and Islamic educational app.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.noklity.sothiknamaz">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="48" alt="Get it on Google Play" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.noklity">
+        <img src="./assets/apps/noklity.png" width="92" height="92" alt="NOKLITY app icon" />
+      </a>
+      <br />
+      <strong>NOKLITY</strong>
+      <p>The official NOKLITY shopping app for products and online commerce.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.noklity">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="48" alt="Get it on Google Play" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.noklity.financeflow">
+        <img src="./assets/apps/finance-flow.png" width="92" height="92" alt="Finance Flow app icon" />
+      </a>
+      <br />
+      <strong>Finance Flow: Expense Tracker</strong>
+      <p>Expense tracking, budgeting, and AI-powered money insights.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.noklity.financeflow">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="48" alt="Get it on Google Play" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.noklity.financepro">
+        <img src="./assets/apps/finance-pro.png" width="92" height="92" alt="Finance Pro app icon" />
+      </a>
+      <br />
+      <strong>Finance Pro</strong>
+      <p>A personal finance and budget management app to track, plan, and grow.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.noklity.financepro">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="48" alt="Get it on Google Play" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/developer?id=NOKLITY"><strong>View all apps by NOKLITY on Google Play →</strong></a>
+</p>
 
 ## Technology
 
