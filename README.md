@@ -1,47 +1,87 @@
-# Hi there, I'm Ahammod Ali 👋 ✨
+<!--
+  Ahammod Ali | GitHub Profile
+  Keep this profile focused on real work. Update project status and links as they become public.
+-->
 
-### 🚀 Tech Entrepreneur | Full-Stack Developer | CSE Student | Hardware Enthusiast
+<div align="center">
 
-A passionate Computer Science & Engineering student driven by building impactful digital ecosystems, exploring hardware architectures, and driving global tech ventures. I bridge the gap between complex software engineering and real-world business execution.
+# Ahammod Ali
 
----
+**Founder · Software Developer · Technology Builder**
 
-### 🏢 Featured Venture: Noklity
-I am the founder of **Noklity**, an emerging e-commerce and retail tech brand focused on delivering streamlined digital commerce solutions. 
+I build software products, business systems, and practical engineering projects.
 
-* 🌐 **Official Website:** [noklity.com](https://noklity.com)
-* 📱 **Mobile App:** Download our official application on the [Google Play Store]([https://play.google.com/store](https://play.google.com/apps/test/com.noklity.financepro/3))
+[Website](https://noklity.com) · [GitHub](https://github.com/ahammod229) · [LinkedIn](https://www.linkedin.com/in/ahammodbd/)
 
-*We leverage a modern stack including React, Node.js, and high-performance cloud databases to provide a fast, secure, and intuitive shopping experience.*
-
----
-
-### 🌟 About Me
-- 🎓 **Education:** Pursuing a B.Sc. in Computer Science & Engineering at Metropolitan University (Batch 61-C).
-- 💻 **Core Focus:** Full-Stack Web Development, Competitive Programming, and Embedded Systems.
-- ⚙️ **Homelab Architecture:** Managing a dedicated personal home server built from a recycled Dell Precision workstation running Ubuntu Server, Netplan, aaPanel, and Tailscale for handling staging environments.
-- 🛠️ **Hardware R&D:** Designing custom hardware automation solutions, including 2S BMS WiFi UPS systems.
+</div>
 
 ---
 
-### 🛠️ Tech Stack & Toolbox
+## About
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Frontend & Mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Play Store](https://img.shields.io/badge/Google_Play-410099?style=flat-square&logo=google-play&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| **Backend & Database**| ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
-| **DevOps & Infrastructure** | ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-56347C?style=flat-square&logo=tailscale&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| **Hardware Engineering** | Custom PCB Design, 2S BMS Circuits, Microcontrollers, Power Logistics |
+I'm a software developer and technology entrepreneur interested in turning practical ideas into useful products. My work spans web applications, mobile apps, business software, payment workflows, and electronics engineering.
+
+- **Founder:** [NOKLITY](https://noklity.com) — technology and commerce venture
+- **Building:** digital products, internal business tools, and customer-facing applications
+- **Exploring:** software engineering, automation, embedded systems, and PCB design
+- **Approach:** ship useful solutions, document the engineering, and keep improving
+
+## Selected work
+
+A selection of projects across software, business systems, and hardware. Some projects are private; their source code and operational details are intentionally not published.
+
+| Project | Area | Overview | Access |
+|---|---|---|---|
+| [ReuseDo](https://github.com/ahammod229/reusedo) | Community marketplace | Bangladesh-focused platform for giving and exchanging pre-owned items, with web app, API, and admin workflows. | Public repository |
+| [Doctorscare](https://github.com/ahammod229/Doctorscare) | Healthcare software | Full-stack clinic and appointment management concept with patient, doctor, and admin experiences. | Public repository |
+| **NOKLITY Storefront** | E-commerce | Storefront and administration platform for product catalog, commerce operations, and brand configuration. | Private project |
+| **NOKLITY Business OS** | Business software | Inventory, purchasing, sales, finance, invoicing, and production workflows for business operations. | Private project |
+| **BanglaQR Payments** | Payment technology | QR-based payment workflow and checkout integration exploration for Bangladesh. | Private project |
+| **Mini DC UPS & PCB Designs** | Hardware engineering | Custom router/ONU backup power boards, battery management, PCB layouts, and manufacturing files. | Private project |
+| **Sothik Namaz** | Mobile application | Bengali-first Flutter app for prayer learning and Islamic educational content. | Private project |
+| **ONROUN Business OS** | Business software | ERP-style workflows for inventory, purchases, sales, partner funds, and reporting. | Private project |
+
+## Technology
+
+Tools and technologies I work with across projects:
+
+**Languages:** JavaScript · TypeScript · C++ · Java · Dart
+
+**Frontend:** React · Next.js · Vite · HTML · CSS · Tailwind CSS
+
+**Backend & data:** Node.js · Express · PostgreSQL · Supabase · Firebase
+
+**Mobile:** Flutter
+
+**Tools & infrastructure:** Git · GitHub · Linux · Docker
+
+**Hardware:** PCB design · power electronics · battery systems · microcontrollers
+
+## NOKLITY
+
+I founded **[NOKLITY](https://noklity.com)** to build a technology-led commerce business. Alongside the storefront, I work on internal software and engineering initiatives that support operations and product development.
+
+Explore the company: **[noklity.com](https://noklity.com)**
+
+## Current interests
+
+- Reliable, maintainable full-stack application design
+- Practical AI and workflow automation
+- Secure payment and commerce infrastructure
+- Embedded systems, power electronics, and PCB engineering
+- Building products around real user and business needs
+
+## Connect
+
+- **Website:** [noklity.com](https://noklity.com)
+- **GitHub:** [@ahammod229](https://github.com/ahammod229)
+- **LinkedIn:** [ahammodbd](https://www.linkedin.com/in/ahammodbd/)
+- **Business contact:** info@noklity.com
 
 ---
 
+<div align="center">
 
+*Building ideas into useful products.*
 
-
-### 🤝 Connect with Me
-- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/ahammodbd) 
-- 🌐 **Business Portfolio:** [[noklity.com](https://noklity.com)](https://www.linkedin.com/in/ahammodbd/)
-- 📧 **Email:** `info@noklity.com` 
-
-
+</div>
